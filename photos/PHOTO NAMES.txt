@@ -3,7 +3,8 @@ Put photos in this folder with these exact names. Each one fills its spot by its
 VISUAL MERCHANDISING
 madewell-window.jpg       big picture
 seasonal-window.jpg       Crossroads
-floor-layout.jpg          Les Miss
+les-miss-cover.png        Les Miss logo, opens the folder
+floor-layout.jpg          Les Miss, first photo in the In store section
 pop-up.jpg                Rag & Bone
 
 CREATIVE WORK
@@ -20,4 +21,4 @@ EXTRA PICTURES (optional, these show when someone clicks the main photo)
 madewell-floor-set.jpg   madewell-before.jpg   madewell-after.jpg   madewell-detail.jpg
 Any other job: add -2 or -3 to its name, like seasonal-window-2.jpg
 (works for seasonal-window, floor-layout, pop-up, les-miss-shoot, skraps-shoot)
-pop-up can also have a -4.
+pop-up can also have a -4, and les-miss-shoot and floor-layout can go up to -6.

@@ -5,7 +5,7 @@ A plain HTML site: `index.html`, `visual-merchandising.html`, `creative-work.htm
 ## How it works
 - Each page holds its own styles. The header, menu, footer, colors and fonts are repeated in all four files, so change shared things in all four.
 - Photos go in `photos/` with the names in `photos/PHOTO NAMES.txt`. A photo fills its box by itself. Main spots with no photo show a labeled box; the extra spots (`-2`, `-3`, and Madewell floor set, before, after, detail) never show on the page itself. They appear in the preview that opens when the main photo is clicked, so a job needs its main photo first.
-- The preview's words come from the hidden `det` block under each job in `visual-merchandising.html` and `creative-work.html`. Its script and styles are repeated in both files.
+- The preview's words come from the hidden `det` block under each job in `visual-merchandising.html` and `creative-work.html`. Its script and styles are repeated in both files. A job can have sections (Les Miss has In store and E-commerce): photos and words with the same `data-sec` go together. A cover marked `data-cover` (the Les Miss logo) only opens the folder and is not one of its photos.
 - Before adding a photo, make a JPEG copy about 2000px wide and remove its location data. iPhone HEIC photos need converting.
 - The CV is `Grace-Gheen-CV.pdf`. Replace it with a file of the same name.
 
