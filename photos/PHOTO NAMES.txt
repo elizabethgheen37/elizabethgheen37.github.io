@@ -17,7 +17,7 @@ full-length.jpg
 editorial-1.jpg
 editorial-2.jpg
 
-EXTRA PICTURES (optional, these spots stay hidden until a photo is there)
+EXTRA PICTURES (optional, these show when someone clicks the main photo)
 madewell-before.jpg   madewell-after.jpg   madewell-detail.jpg
 Any other job: add -2 or -3 to its name, like seasonal-window-2.jpg
 (works for seasonal-window, floor-layout, pop-up, les-miss-shoot, skraps-shoot)

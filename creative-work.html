@@ -59,6 +59,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .more img,.sl img,.pv button{cursor:pointer}.more img:focus-visible,.sl img:focus-visible{outline:3px solid #1c1412;outline-offset:-3px}
 html:has(.pv[open]){overflow:hidden}
 .pv{box-sizing:border-box;width:min(1120px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:clamp(16px,2vw,28px);border:0;background:#f1ede3;color:#1c1412;font-family:'Courier Prime','Courier New',monospace;font-size:18px;line-height:1.42;overflow:auto}
+/* Extra photos show only inside the preview, not on the page */
+.more{display:none!important}
 .pv::backdrop{background:rgba(85,38,74,.88)}
 .pv .bar{display:flex;gap:24px;align-items:center;justify-content:flex-end}.pv .bar span{margin-right:auto}
 .pv button{font:inherit;color:#55264a;background:none;border:0;padding:9px 0;text-decoration:underline;text-underline-offset:3px}.pv button:hover{color:#1c1412}.pv button:focus-visible{outline:3px solid #1c1412;outline-offset:2px}
@@ -80,7 +82,8 @@ html:has(.pv[open]){overflow:hidden}
   function show(i){
     at=(i+set.length)%set.length;
     big.src=set[at].src;big.alt=set[at].alt||name+', photo '+(at+1);
-    pv.querySelector('.bar span').textContent=set.length>1?(at+1)+' of '+set.length:'';
+    var cap=set[at].parentNode.querySelector('figcaption');
+    pv.querySelector('.bar span').textContent=(set.length>1?(at+1)+' of '+set.length:'')+(cap?', '+cap.textContent:'');
   }
   function open(img){
     var job=img.closest('[data-job]').dataset.job,all='[data-job="'+job+'"] ',det=document.querySelector(all+'.det');
