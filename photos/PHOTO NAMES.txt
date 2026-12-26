@@ -3,8 +3,7 @@ Put photos in this folder with these exact names. Each one fills its spot by its
 VISUAL MERCHANDISING
 madewell-window.jpg       big picture
 seasonal-window.jpg       Crossroads
-les-miss-cover.png        Les Miss logo, opens the folder
-floor-layout.jpg          Les Miss, first photo in the In store section
+floor-layout.jpg          Les Miss, the cover and first In store photo
 pop-up.jpg                Rag & Bone
 
 CREATIVE WORK
